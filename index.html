@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Crew Style</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0b0b0f;color:white}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#111}
+.logo{font-size:24px;font-weight:800;letter-spacing:2px}
+nav a{color:white;margin-left:20px;text-decoration:none;font-size:14px}
+.hero{height:70vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(180deg,#0b0b0f,#1a1a25)}
+.hero h1{font-size:48px;margin-bottom:10px}
+.hero p{opacity:.8}
+.btn{margin-top:20px;padding:12px 28px;background:white;color:black;border:none;font-weight:700;cursor:pointer}
+.products{padding:60px 40px}
+.products h2{text-align:center;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+.card{background:#16161f;padding:20px;border-radius:10px;text-align:center}
+.card img{width:100%;border-radius:8px}
+.price{margin-top:10px;font-weight:bold}
+footer{text-align:center;padding:30px;background:#111;margin-top:60px;font-size:14px;opacity:.8}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">NC | NOVA CREW</div>
+<nav>
+<a href="#">Home</a>
+<a href="#products">Shop</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Nova Crew</h1>
+<p>Join The Crew</p>
+<button class="btn">Shop Now</button>
+</div>
+</section>
+
+<section class="products" id="products">
+<h2>Featured Products</h2>
+<div class="grid">
+
+<div class="card">
+<a href="hoodie-front.jpg">
+<img src="hoodie-front.jpg">
+<a href="hoodie-back.jpg">
+<img src="hoodie-back.jpg">
+</a>
+<h3>NC Hoodie</h3>
+<div class="price">400$</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x350">
+<h3>Nova Crew T-Shirt</h3>
+<div class="price">300$</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x350">
+<h3>NC Cap</h3>
+<div class="price">100$</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x350">
+<h3>Oversized Hoodie</h3>
+<div class="price">500$</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Nova Crew — Join The Crew
+</footer>
+
+</body>
+</html>
